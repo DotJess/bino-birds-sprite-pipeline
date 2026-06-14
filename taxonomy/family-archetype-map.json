@@ -1,0 +1,648 @@
+{
+  "archetypes": {
+    "A_strider": {
+      "flight": "direct",
+      "takeoff": "crouch_climb",
+      "gait": "walk",
+      "forage": "ground_peck"
+    },
+    "B_perch_hunter": {
+      "flight": "drop_glide",
+      "takeoff": "tip_forward",
+      "gait": "none",
+      "forage": "plunge"
+    },
+    "C_parrot_climber": {
+      "flight": "undulating",
+      "takeoff": "lean_drop",
+      "gait": "climb",
+      "forage": "clamber"
+    },
+    "D_flitter": {
+      "flight": "bounding",
+      "takeoff": "light_pop",
+      "gait": "hop",
+      "forage": "sally"
+    },
+    "G_cockatoo": {
+      "flight": "deep_buoyant",
+      "takeoff": "heave_screech",
+      "gait": "waddle",
+      "forage": "ground_forage"
+    },
+    "H_trunk_climber": {
+      "flight": "undulating",
+      "takeoff": "lean_drop",
+      "gait": "trunk_climb",
+      "forage": "bark_glean"
+    },
+    "I_wader": {
+      "flight": "floppy_direct",
+      "takeoff": "heave",
+      "gait": "stalk_walk",
+      "forage": "probe"
+    },
+    "J_swimmer": {
+      "flight": "direct_heavy",
+      "takeoff": "heave",
+      "gait": "paddle",
+      "forage": "dabble"
+    },
+    "K_aerialist": {
+      "flight": "continuous",
+      "takeoff": "launch",
+      "gait": "shuffle",
+      "forage": "hawk"
+    },
+    "L_skulker": {
+      "flight": "weak_whirr",
+      "takeoff": "light_pop",
+      "gait": "creep",
+      "forage": "ground_glean"
+    },
+    "M_gleaner": {
+      "flight": "flit",
+      "takeoff": "light_pop",
+      "gait": "hop",
+      "forage": "foliage_glean"
+    },
+    "N_dove": {
+      "flight": "whirr_glide",
+      "takeoff": "clatter",
+      "gait": "walk_bob",
+      "forage": "ground_peck"
+    },
+    "O_honeyeater": {
+      "flight": "direct",
+      "takeoff": "light_pop",
+      "gait": "hop",
+      "forage": "nectar_probe"
+    },
+    "P_raptor": {
+      "flight": "soar",
+      "takeoff": "heave",
+      "gait": "none",
+      "forage": "stoop"
+    },
+    "Q_groundfowl": {
+      "flight": "burst_flush",
+      "takeoff": "explosive",
+      "gait": "walk_scratch",
+      "forage": "scratch"
+    }
+  },
+  "families": {
+    "Woodswallows, Bellmagpies, and Allies": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Crows, Jays, and Magpies": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Old World Orioles": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Larks": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Wagtails and Pipits": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Thrushes and Allies": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Starlings": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Old World Sparrows": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Australo-Papuan Bellbirds": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Pseudo-Babblers": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "White-winged Chough and Apostlebird": {
+      "archetype": "A_strider",
+      "launch_phase": 1
+    },
+    "Honeyeaters": {
+      "archetype": "O_honeyeater",
+      "launch_phase": 1
+    },
+    "Old World Parrots": {
+      "archetype": "C_parrot_climber",
+      "launch_phase": 1
+    },
+    "New World and African Parrots": {
+      "archetype": "C_parrot_climber",
+      "launch_phase": 1
+    },
+    "Cockatoos": {
+      "archetype": "G_cockatoo",
+      "launch_phase": 1
+    },
+    "Fairywrens": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Australasian Robins": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Fantails": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Monarch Flycatchers": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Whistlers and Allies": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Cuckooshrikes": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Cuckoos": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "White-eyes, Yuhinas, and Allies": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Bulbuls": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Finches, Euphonias, and Allies": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Waxbills and Allies": {
+      "archetype": "D_flitter",
+      "launch_phase": 1
+    },
+    "Thornbills and Allies": {
+      "archetype": "M_gleaner",
+      "launch_phase": 1
+    },
+    "Pardalotes": {
+      "archetype": "M_gleaner",
+      "launch_phase": 1
+    },
+    "Flowerpeckers": {
+      "archetype": "M_gleaner",
+      "launch_phase": 1
+    },
+    "Shrike-tits": {
+      "archetype": "M_gleaner",
+      "launch_phase": 1
+    },
+    "Australasian Treecreepers": {
+      "archetype": "H_trunk_climber",
+      "launch_phase": 1
+    },
+    "Sittellas": {
+      "archetype": "H_trunk_climber",
+      "launch_phase": 1
+    },
+    "Pigeons and Doves": {
+      "archetype": "N_dove",
+      "launch_phase": 1
+    },
+    "Kingfishers": {
+      "archetype": "B_perch_hunter",
+      "launch_phase": 1
+    },
+    "Frogmouths": {
+      "archetype": "B_perch_hunter",
+      "launch_phase": 1
+    },
+    "Owlet-nightjars": {
+      "archetype": "B_perch_hunter",
+      "launch_phase": 1
+    },
+    "Nightjars and Allies": {
+      "archetype": "B_perch_hunter",
+      "launch_phase": 1
+    },
+    "Owls": {
+      "archetype": "P_raptor",
+      "launch_phase": 1
+    },
+    "Barn-Owls": {
+      "archetype": "P_raptor",
+      "launch_phase": 1
+    },
+    "Hawks, Eagles, and Kites": {
+      "archetype": "P_raptor",
+      "launch_phase": 1
+    },
+    "Falcons and Caracaras": {
+      "archetype": "P_raptor",
+      "launch_phase": 1
+    },
+    "Swallows": {
+      "archetype": "K_aerialist",
+      "launch_phase": 1
+    },
+    "Swifts": {
+      "archetype": "K_aerialist",
+      "launch_phase": 1
+    },
+    "Drongos": {
+      "archetype": "K_aerialist",
+      "launch_phase": 1
+    },
+    "Bee-eaters": {
+      "archetype": "K_aerialist",
+      "launch_phase": 1
+    },
+    "Rollers": {
+      "archetype": "K_aerialist",
+      "launch_phase": 1
+    },
+    "Cassowaries and Emu": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 1
+    },
+    "Megapodes": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 1
+    },
+    "Pheasants, Grouse, and Allies": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 1
+    },
+    "New World Quail": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 1
+    },
+    "Buttonquail": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 1
+    },
+    "Sandpipers and Allies": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Plovers and Lapwings": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Stilts and Avocets": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Oystercatchers": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Thick-knees": {
+      "archetype": "L_skulker",
+      "launch_phase": 2
+    },
+    "Pratincoles and Coursers": {
+      "archetype": "K_aerialist",
+      "launch_phase": 2
+    },
+    "Painted-Snipes": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Jacanas": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Herons, Egrets, and Bitterns": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Ibises and Spoonbills": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Storks": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Cranes": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Ducks, Geese, and Waterfowl": {
+      "archetype": "J_swimmer",
+      "launch_phase": 2
+    },
+    "Magpie Goose": {
+      "archetype": "J_swimmer",
+      "launch_phase": 2
+    },
+    "Grebes": {
+      "archetype": "J_swimmer",
+      "launch_phase": 2
+    },
+    "Cormorants and Shags": {
+      "archetype": "J_swimmer",
+      "launch_phase": 2
+    },
+    "Anhingas": {
+      "archetype": "J_swimmer",
+      "launch_phase": 2
+    },
+    "Pelicans": {
+      "archetype": "J_swimmer",
+      "launch_phase": 2
+    },
+    "Rails, Gallinules, and Coots": {
+      "archetype": "I_wader",
+      "launch_phase": 2
+    },
+    "Gulls, Terns, and Skimmers": {
+      "archetype": "K_aerialist",
+      "launch_phase": 2
+    },
+    "Osprey": {
+      "archetype": "P_raptor",
+      "launch_phase": 2
+    },
+    "Grassbirds and Allies": {
+      "archetype": "L_skulker",
+      "launch_phase": 2
+    },
+    "Reed Warblers and Allies": {
+      "archetype": "L_skulker",
+      "launch_phase": 2
+    },
+    "Cisticolas and Allies": {
+      "archetype": "L_skulker",
+      "launch_phase": 2
+    },
+    "Lyrebirds": {
+      "archetype": "L_skulker",
+      "launch_phase": 3
+    },
+    "Bowerbirds": {
+      "archetype": "M_gleaner",
+      "launch_phase": 3
+    },
+    "Birds-of-Paradise": {
+      "archetype": "M_gleaner",
+      "launch_phase": 3
+    },
+    "Pittas": {
+      "archetype": "L_skulker",
+      "launch_phase": 3
+    },
+    "Whipbirds and Wedgebills": {
+      "archetype": "L_skulker",
+      "launch_phase": 3
+    },
+    "Logrunners": {
+      "archetype": "L_skulker",
+      "launch_phase": 3
+    },
+    "Scrub-birds": {
+      "archetype": "L_skulker",
+      "launch_phase": 3
+    },
+    "Bristlebirds": {
+      "archetype": "L_skulker",
+      "launch_phase": 3
+    },
+    "Quail-thrushes and Jewel-babblers": {
+      "archetype": "L_skulker",
+      "launch_phase": 3
+    },
+    "Shearwaters and Petrels": {
+      "archetype": "P_raptor",
+      "launch_phase": 0
+    },
+    "Albatrosses": {
+      "archetype": "P_raptor",
+      "launch_phase": 0
+    },
+    "Northern Storm-Petrels": {
+      "archetype": "K_aerialist",
+      "launch_phase": 0
+    },
+    "Southern Storm-Petrels": {
+      "archetype": "K_aerialist",
+      "launch_phase": 0
+    },
+    "Boobies and Gannets": {
+      "archetype": "B_perch_hunter",
+      "launch_phase": 0
+    },
+    "Frigatebirds": {
+      "archetype": "P_raptor",
+      "launch_phase": 0
+    },
+    "Tropicbirds": {
+      "archetype": "K_aerialist",
+      "launch_phase": 0
+    },
+    "Skuas and Jaegers": {
+      "archetype": "P_raptor",
+      "launch_phase": 0
+    },
+    "Penguins": {
+      "archetype": "J_swimmer",
+      "launch_phase": 0
+    },
+    "Bustards": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 0
+    },
+    "Plains-wanderer": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 0
+    },
+    "Ostriches": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 0
+    },
+    "Guineafowl": {
+      "archetype": "Q_groundfowl",
+      "launch_phase": 0
+    },
+    "Weavers and Allies": {
+      "archetype": "D_flitter",
+      "launch_phase": 0
+    }
+  },
+  "features": {
+    "superb_lyrebird": {
+      "behaviour": "tail_fan_mimicry_dance",
+      "launch_phase": 3,
+      "effort": "S"
+    },
+    "satin_bowerbird": {
+      "behaviour": "bower_display_wingbuzz",
+      "launch_phase": 3,
+      "effort": "S"
+    },
+    "paradise_riflebird": {
+      "behaviour": "wing_circle_shield_dance",
+      "launch_phase": 3,
+      "effort": "S"
+    },
+    "brolga": {
+      "behaviour": "crane_dance_leap_bow",
+      "launch_phase": 2,
+      "effort": "S"
+    },
+    "australasian_darter": {
+      "behaviour": "spearfish_wing_dry",
+      "launch_phase": 2,
+      "effort": "S"
+    },
+    "australian_brushturkey": {
+      "behaviour": "mound_rake",
+      "launch_phase": 1,
+      "effort": "S"
+    },
+    "emu": {
+      "behaviour": "flightless_run_chicks",
+      "launch_phase": 1,
+      "effort": "S"
+    },
+    "regent_bowerbird": {
+      "behaviour": "bower_attend",
+      "launch_phase": 3,
+      "effort": "A"
+    },
+    "green_catbird": {
+      "behaviour": "cat_wail_gape",
+      "launch_phase": 3,
+      "effort": "A"
+    },
+    "eastern_whipbird": {
+      "behaviour": "whipcrack_duet",
+      "launch_phase": 3,
+      "effort": "A"
+    },
+    "noisy_pitta": {
+      "behaviour": "ground_hop_snail_anvil",
+      "launch_phase": 3,
+      "effort": "A"
+    },
+    "rainbow_bee_eater": {
+      "behaviour": "aerial_hawk_prey_bash",
+      "launch_phase": 1,
+      "effort": "A"
+    },
+    "dollarbird": {
+      "behaviour": "tumble_roll_display",
+      "launch_phase": 1,
+      "effort": "A"
+    },
+    "apostlebird": {
+      "behaviour": "social_mob_display",
+      "launch_phase": 1,
+      "effort": "A"
+    },
+    "white_winged_chough": {
+      "behaviour": "social_mob_display",
+      "launch_phase": 1,
+      "effort": "A"
+    },
+    "comb_crested_jacana": {
+      "behaviour": "lilypad_walk",
+      "launch_phase": 2,
+      "effort": "A"
+    },
+    "black_necked_stork": {
+      "behaviour": "stalk_bill_clatter",
+      "launch_phase": 2,
+      "effort": "A"
+    },
+    "royal_spoonbill": {
+      "behaviour": "bill_sweep_plumes",
+      "launch_phase": 2,
+      "effort": "A"
+    },
+    "australasian_bittern": {
+      "behaviour": "sky_point_sway",
+      "launch_phase": 2,
+      "effort": "A"
+    },
+    "black_swan": {
+      "behaviour": "wing_arch_threat",
+      "launch_phase": 1,
+      "effort": "A"
+    },
+    "tawny_frogmouth": {
+      "behaviour": "broken_branch_camo",
+      "launch_phase": 1,
+      "effort": "A"
+    },
+    "australian_pelican": {
+      "behaviour": "pouch_scoop",
+      "launch_phase": 1,
+      "effort": "A"
+    },
+    "malleefowl": {
+      "behaviour": "mound_tend",
+      "launch_phase": 0,
+      "effort": "S"
+    },
+    "australian_bustard": {
+      "behaviour": "boom_strut",
+      "launch_phase": 0,
+      "effort": "S"
+    }
+  },
+  "mvp_publish": [
+    "crested_pigeon",
+    "tawny_frogmouth",
+    "masked_lapwing",
+    "australian_pelican",
+    "wedge_tailed_eagle",
+    "laughing_kookaburra",
+    "sacred_kingfisher",
+    "sulphur_crested_cockatoo",
+    "australian_king_parrot",
+    "crimson_rosella",
+    "superb_fairywren",
+    "pied_currawong",
+    "magpie_lark",
+    "silvereye",
+    "willie_wagtail",
+    "noisy_miner",
+    "rainbow_lorikeet",
+    "galah",
+    "nankeen_kestrel",
+    "australian_magpie",
+    "new_holland_honeyeater",
+    "eastern_spinebill",
+    "white_throated_treecreeper",
+    "welcome_swallow",
+    "gray_fantail",
+    "eastern_yellow_robin",
+    "gray_butcherbird",
+    "maned_duck",
+    "pacific_black_duck",
+    "rainbow_bee_eater",
+    "australian_brushturkey"
+  ],
+  "warnings": {
+    "unmapped_families": [],
+    "missing_features": [],
+    "missing_mvp": []
+  }
+}

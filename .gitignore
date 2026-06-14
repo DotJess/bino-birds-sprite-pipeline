@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated art / outputs
+*.png
+*.jpg
+*.jpeg
+*.webp
+out/
+output/
+assets/
+
+# OS
+.DS_Store
